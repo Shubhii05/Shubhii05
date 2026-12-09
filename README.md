@@ -5,7 +5,7 @@
 
 <!-- Static message that dissolves and reforms as pixels; Cascadia Code style. -->
 <p align="center">
-  <img src="./assets/pixel-dissolve.gif" width="760" alt="while (curious) { learn(); build(); } pixel dissolve animation" />
+  <img src="./assets/pixel-dissolve.gif?rev=cf8b495" width="760" alt="Curiosity themed pixel dissolve animation" />
 </p>
 
 <p align="center"><code>“Build with curiosity. Ship with care.”</code></p>
