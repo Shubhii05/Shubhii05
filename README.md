@@ -1,6 +1,6 @@
-<!-- Banner: waving gradient header (indigo -> cyan). Swap `text=` for any title. -->
+<!-- Header background image supplied by Shubhi -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:06b6d4&height=230&section=header&text=Shubhi%20Gupta&fontSize=58&fontColor=ffffff&fontAlign=50&fontAlignY=36&animation=fadeIn&desc=Computer%20Science%20Student%20%E2%80%A2%20Aspiring%20Software%20Developer&descAlignY=58&descSize=18&stroke=06b6d4&strokeWidth=1" width="100%" alt="Shubhi Gupta — Computer Science Student and Aspiring Software Developer" />
+  <img src="./assets/developer-bg.jpg" width="100%" alt="Developer banner" />
 </p>
 
 <!-- Animated typing line (custom font: Fira Code) -->
@@ -111,24 +111,18 @@ Personal portfolio site built with HTML, CSS, and JavaScript.
   <img src="https://img.shields.io/badge/REST%20APIs-312e81?style=for-the-badge&labelColor=0f172a" alt="REST APIs" />
 </p>
 
-## 📊 GitHub at a glance
+## 🧩 LeetCode progress
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shubhii05&show_icons=true&hide_border=true&bg_color=0f172a&title_color=06b6d4&icon_color=a5b4fc&text_color=e2e8f0&ring_color=06b6d4&rank_icon=github" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubhii05&layout=compact&hide_border=true&bg_color=0f172a&title_color=06b6d4&text_color=e2e8f0" alt="Most used languages" />
+  <a href="https://leetcode.com/u/ShubhiGupta05/">
+    <img src="https://leetcode-stats-six.vercel.app/ShubhiGupta05?theme=dark" alt="LeetCode problems solved by Shubhi" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shubhii05&hide_border=true&background=0f172a&ring=06b6d4&fire=f59e0b&currStreakLabel=06b6d4&sideLabels=a5b4fc&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=94a3b8" alt="GitHub streak" />
+  <a href="https://leetcode.com/u/ShubhiGupta05/">
+    <img src="https://leetcode-stats-six.vercel.app/ShubhiGupta05/graph?theme=dark&width=1000" alt="LeetCode submissions over the past year" width="100%" />
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubhii05&bg_color=0f172a&color=a5b4fc&line=06b6d4&point=ffffff&area=true&area_color=312e81&hide_border=true" alt="Contribution graph" width="95%" />
-</p>
-
-<!-- Footer wave + closing line -->
 <p align="center"><i>✨ Always learning, building, and improving — one project at a time. ✨</i></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,55:312e81,100:0f172a&height=130&section=footer" width="100%" alt="" />
-</p>
