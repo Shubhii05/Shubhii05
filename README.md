@@ -3,31 +3,26 @@
   <img src="./assets/developer-bg.jpg" width="100%" alt="Developer banner" />
 </p>
 
-<!-- Animated typing line (custom font: Fira Code) -->
+<!-- Static message that dissolves and reforms as pixels; Cascadia Code style. -->
 <p align="center">
-  <a href="https://github.com/Shubhii05">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=06B6D4&center=true&vCenter=true&width=640&height=45&lines=Hi%2C+I'm+Shubhi+%F0%9F%91%8B;Full-stack+builder+%7C+Problem+solver;Turning+ideas+into+well-crafted+software+%E2%9C%A8;Always+learning%2C+one+project+at+a+time+%F0%9F%9A%80" alt="Typing animation" />
-  </a>
+  <img src="./assets/pixel-dissolve.gif" width="760" alt="while (curious) { learn(); build(); } pixel dissolve animation" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shubhii05&label=Profile%20views&color=312e81&style=for-the-badge&labelColor=0f172a" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Shubhii05?style=for-the-badge&logo=github&color=06b6d4&labelColor=0f172a" alt="GitHub followers" />
-</p>
+<p align="center"><code>“Build with curiosity. Ship with care.”</code></p>
 
 <p align="center">
-  <a href="https://shubhiportfolio-shubhigupta775-8699s-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-312e81?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/shubhigupta0504/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/ShubhiGupta05/"><img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://shubhiportfolio-shubhigupta775-8699s-projects.vercel.app/"><code>PORTFOLIO</code></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/shubhigupta0504/"><code>LINKEDIN</code></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/ShubhiGupta05/"><code>LEETCODE</code></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<hr />
 
-## 👩‍💻 About me
+## `01 // About me`
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="100%" valign="top">
 
 ```yaml
 name:      Shubhi Gupta
@@ -41,15 +36,11 @@ I enjoy turning ideas into polished products. From visual ML pipeline builders t
 AI-native automation platforms, I like projects where thoughtful design meets solid engineering.
 
 </td>
-<td width="38%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=700&color=A5B4FC&center=true&vCenter=true&width=260&height=90&lines=while(alive)+%7B;++learn()%3B;++build()%3B;++ship()%3B;%7D" alt="code loop" />
-
-</td>
 </tr>
 </table>
 
-## 🚀 Featured projects
+## `02 // Featured projects`
 
 <table>
 <tr>
@@ -58,9 +49,9 @@ AI-native automation platforms, I like projects where thoughtful design meets so
 ### 🧠 [ModelForge](https://github.com/Shubhii05/modelforge)
 Visual machine-learning pipeline builder with a React frontend and FastAPI backend.
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/ML-312e81?style=flat-square" alt="Machine Learning" />
+<img src="https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/FastAPI-18181b?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/ML-18181b?style=flat-square" alt="Machine Learning" />
 
 </td>
 <td width="50%" valign="top">
@@ -68,9 +59,9 @@ Visual machine-learning pipeline builder with a React frontend and FastAPI backe
 ### 🔄 [Lumen Flow](https://github.com/Shubhii05/autopilot-ai)
 AI-native data automation platform for connecting models, warehouses, and SaaS tools.
 
-<img src="https://img.shields.io/badge/AI-06b6d4?style=flat-square&logoColor=white" alt="AI" />
-<img src="https://img.shields.io/badge/Automation-312e81?style=flat-square" alt="Automation" />
-<img src="https://img.shields.io/badge/Data-0f172a?style=flat-square" alt="Data" />
+<img src="https://img.shields.io/badge/AI-18181b?style=flat-square&logoColor=white" alt="AI" />
+<img src="https://img.shields.io/badge/Automation-18181b?style=flat-square" alt="Automation" />
+<img src="https://img.shields.io/badge/Data-18181b?style=flat-square" alt="Data" />
 
 </td>
 </tr>
@@ -80,8 +71,8 @@ AI-native data automation platform for connecting models, warehouses, and SaaS t
 ### 📄 [C++ Resume Matcher](https://github.com/Shubhii05/cpp-resume-matcher)
 Scores resume and job-profile matches using skill, project, and education criteria.
 
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Algorithms-F59E0B?style=flat-square&logoColor=black" alt="Algorithms" />
+<img src="https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Algorithms-18181b?style=flat-square&logoColor=white" alt="Algorithms" />
 
 </td>
 <td width="50%" valign="top">
@@ -89,29 +80,29 @@ Scores resume and job-profile matches using skill, project, and education criter
 ### 🎨 [Portfolio](https://github.com/Shubhii05/Portfolio)
 Personal portfolio site built with HTML, CSS, and JavaScript.
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
 
 </td>
 </tr>
 </table>
 
-## 🧰 Tools & technologies
+## `03 // Tech stack`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,js,py,react,nodejs,express,html,css,postgres,mysql,redis,git,github,vscode&theme=dark&perline=7" alt="Tech stack icons" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-312e81?style=for-the-badge&labelColor=0f172a" alt="DSA" />
-  <img src="https://img.shields.io/badge/OOP-06b6d4?style=for-the-badge&labelColor=0f172a" alt="OOP" />
-  <img src="https://img.shields.io/badge/DBMS-312e81?style=for-the-badge&labelColor=0f172a" alt="DBMS" />
-  <img src="https://img.shields.io/badge/System%20Design-06b6d4?style=for-the-badge&labelColor=0f172a" alt="System Design" />
-  <img src="https://img.shields.io/badge/REST%20APIs-312e81?style=for-the-badge&labelColor=0f172a" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-18181b?style=for-the-badge&labelColor=0f172a" alt="DSA" />
+  <img src="https://img.shields.io/badge/OOP-18181b?style=for-the-badge&labelColor=0f172a" alt="OOP" />
+  <img src="https://img.shields.io/badge/DBMS-18181b?style=for-the-badge&labelColor=0f172a" alt="DBMS" />
+  <img src="https://img.shields.io/badge/System%20Design-18181b?style=for-the-badge&labelColor=0f172a" alt="System Design" />
+  <img src="https://img.shields.io/badge/REST%20APIs-18181b?style=for-the-badge&labelColor=0f172a" alt="REST APIs" />
 </p>
 
-## 🧩 LeetCode progress
+## `04 // LeetCode progress`
 
 <p align="center">
   <a href="https://leetcode.com/u/ShubhiGupta05/">
