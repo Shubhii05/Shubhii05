@@ -11,9 +11,9 @@
 <p align="center"><code>“Build with curiosity. Ship with care.”</code></p>
 
 <p align="center">
-  <a href="https://shubhiportfolio-shubhigupta775-8699s-projects.vercel.app/"><code>PORTFOLIO</code></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/shubhigupta0504/"><code>LINKEDIN</code></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/ShubhiGupta05/"><code>LEETCODE</code></a>
+  <a href="https://shubhiportfolio-shubhigupta775-8699s-projects.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-18181b?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090b" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/shubhigupta0504/"><img src="https://img.shields.io/badge/LINKEDIN-18181b?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090b" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/ShubhiGupta05/"><img src="https://img.shields.io/badge/LEETCODE-18181b?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=09090b" alt="LeetCode" /></a>
 </p>
 
 <hr />
@@ -91,7 +91,20 @@ Personal portfolio site built with HTML, CSS, and JavaScript.
 ## `03 // Tech stack`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,js,py,react,nodejs,express,html,css,postgres,mysql,redis,git,github,vscode&theme=dark&perline=7" alt="Tech stack icons" />
+  <img src="https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-18181b?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-18181b?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS+Code-18181b?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
 <p align="center">
