@@ -1,6 +1,6 @@
 <!-- Header background image supplied by Shubhi -->
 <p align="center">
-  <img src="./assets/developer-bg.jpg?rev=f43d27ad" width="100%" alt="Dark textured banner" />
+  <img src="./assets/developer-bg.jpg?rev=0e658fea" width="100%" alt="Developer banner" />
 </p>
 
 <!-- Static message that dissolves and reforms as pixels; Cascadia Code style. -->
